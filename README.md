@@ -15,7 +15,6 @@
 - CSS
 - JavaScript
 - Java
-- Git & GitHub
 
 ### Current Goals
 - Build responsive and user-friendly websites.
